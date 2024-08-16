@@ -1,0 +1,10 @@
+_## **Ejercicios Semana 1**_
+
+**Ejercicio 1**
+![Captura de pantalla 2024-08-15 145746](https://github.com/user-attachments/assets/64c93e37-4727-43e6-888c-b56dc3b8f8d5)
+
+**Ejercicio 2**
+![Captura de pantalla 2024-08-15 145052](https://github.com/user-attachments/assets/30f5c7cb-152b-4582-a4f1-4328dd50159b)
+
+**Ejercicio 3**
+![Captura de pantalla 2024-08-15 145746](https://github.com/user-attachments/assets/cff79576-5450-4160-ab91-4fbb8016ed22)
