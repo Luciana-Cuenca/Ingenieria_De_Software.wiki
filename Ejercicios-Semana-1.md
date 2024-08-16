@@ -10,4 +10,4 @@
 
 **Ejercicio 3**
 
-![Captura de pantalla 2024-08-15 145746](https://github.com/user-attachments/assets/cff79576-5450-4160-ab91-4fbb8016ed22)
+![Captura de pantalla 2024-08-15 144904](https://github.com/user-attachments/assets/6652af27-ef84-4010-9bdd-0c6ddb62c51e)
