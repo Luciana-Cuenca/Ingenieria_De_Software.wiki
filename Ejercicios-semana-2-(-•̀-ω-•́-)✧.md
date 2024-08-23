@@ -1,5 +1,4 @@
 
-![FnafFiveNightsAtFreddy'SGIF](https://github.com/user-attachments/assets/6461dd2a-9656-4e33-a0cd-3ca950368a3f)
 
 ## Ejercicio 1
 
@@ -14,3 +13,7 @@
 ## Ejercicio 3
 
 ![Captura de pantalla 2024-08-22 232705](https://github.com/user-attachments/assets/72e4dd44-d1a6-4aeb-b41b-d35a8a951f2e)
+
+
+
+![FnafFiveNightsAtFreddy'SGIF](https://github.com/user-attachments/assets/6461dd2a-9656-4e33-a0cd-3ca950368a3f)
