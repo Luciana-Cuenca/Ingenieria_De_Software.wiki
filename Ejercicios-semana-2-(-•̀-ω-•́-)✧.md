@@ -1,6 +1,8 @@
 <div align="center">
 
 # Ejercicios semana 2
+![DancingDuckDanceDuckGIF](https://github.com/user-attachments/assets/b4d5ef9a-bbab-4b5e-875a-8cd8149af991)
+
 
 
 ### Ejercicio 1
