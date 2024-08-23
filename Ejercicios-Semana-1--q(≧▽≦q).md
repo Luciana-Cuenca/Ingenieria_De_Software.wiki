@@ -1,4 +1,4 @@
-## **Ejercicios Semana 1**
+
 
 ![BailesGIF](https://github.com/user-attachments/assets/ec0d9144-d2df-4715-8194-f5bc25f7891e)
 
