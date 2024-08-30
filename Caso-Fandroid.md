@@ -1,7 +1,8 @@
 
-## Requerimientos funcionales
+## Requerimientos funcionales y no funcionales
 
-[Requerimientos caso 1.pdf](https://github.com/user-attachments/files/16822024/Requerimientos.caso.1.pdf)
+![Captura de pantalla 2024-08-30 160914](https://github.com/user-attachments/assets/abf9b973-0d97-425b-a45e-db01e56ebb9f)
+
 
 ## Diagrama De Contextos
 
